@@ -1,0 +1,2 @@
+We are looking for an AI Intern with knowledge of Python, Machine Learning,
+Natural Language Processing, data preprocessing, and model evaluation.
